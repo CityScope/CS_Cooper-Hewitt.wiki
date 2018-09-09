@@ -75,13 +75,13 @@ You can review the original document here:
 
 NOTE: Question number 9) How are we going to project data? had a typo issue that was fixed in during the voting process. That is the reason why there are 2 Options-2 in the answer. The real answer is the sum of both
 
-[https://github.com/LAAP/CS_Cooper-Hewitt_WIKI/blob/master/180909_CS_Collaborative_Design_Test.pdf](CS_Collaborative_Design_Test)
+[CS_Collaborative_Design_Test.pdf](https://github.com/LAAP/CS_Cooper-Hewitt_WIKI/blob/master/180909_CS_Collaborative_Design_Test.pdf)
 
 # Interpretation:
 
 After analyzing the answers, I have made a wrap-up document with an "interpretation" of the most voted insights:
 
-[https://github.com/LAAP/CS_Cooper-Hewitt_WIKI/blob/master/180909_Interpretation_OF-Quest_outputs.pdf](Interpretation)
+[Interpretation_OF-Quest_outputs](https://github.com/LAAP/CS_Cooper-Hewitt_WIKI/blob/master/180909_Interpretation_OF-Quest_outputs.pdf)
 
 Please, let me know your thoughts
 
