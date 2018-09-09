@@ -1,6 +1,7 @@
 # **CS Collaborative Design Test**
 
 Please, find below the most popular votes of the test.
+
 This is not a set stone document, but it may help to navigate the decision-making process.
 
 ## **Outputs**
