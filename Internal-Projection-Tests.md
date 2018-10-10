@@ -13,6 +13,6 @@ we do not know how much we have control over the projector installation,
 image size will increase if we can set back, have larger mirrors.
 please take this as the **worst** case scenario.
 
-![](./images/above_projector.png)
+![](./images/above_projection.png)
 
 
