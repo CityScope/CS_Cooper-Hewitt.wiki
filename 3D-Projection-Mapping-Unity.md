@@ -30,3 +30,12 @@ To be updated...
 ## Oct 8th, 2018
 * Applied 8 point box morph on CityMatrix test table and the result is very promising. 
 <img src="https://github.com/popabczhang/3d_projection_mapping_unity/blob/master/doc/181008_box%20morph%20on%20citymatrix.jpg" width="1000">
+
+## Oct 10th, 2018
+* Added animated texture for roof top. MP4 is needed as source file.  
+![](https://github.com/popabczhang/3d_projection_mapping_unity/blob/master/doc/181010_anim-texture.gif)  
+Animation in the image above is from Maitana Iruretagoyena.  
+* The animated texture works very well with box-morph script.  
+![](https://github.com/popabczhang/3d_projection_mapping_unity/blob/master/doc/181010_box-morph-anim.gif)  
+* Box-morph script updated so that it automatically clone the origianl parent gameobject that you would like to morph and morph the cloned one. It diactivate the origianl gameobject automatically. 
+* Update the table top drawing mesh from quad to plan(10x10 grid) so that the box morph can work correctly. Quad has to few vertices, when morph, the distortion is not smooth. 
