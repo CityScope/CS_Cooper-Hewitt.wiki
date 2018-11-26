@@ -1,4 +1,5 @@
-See issue #67 
+See issue #67
+https://github.com/CityScope/CS_Cooper-Hewitt/issues/67 
 
 Nov,01, 2018. Here is the link to the latest Road Graph Network in Rhino:
 
