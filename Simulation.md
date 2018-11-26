@@ -1,7 +1,5 @@
 ![](images/simulation.png)
 
----- KeyBoard ShortCut -----
-
 | key | function |
 | --- | --- |
 | k | keystone | 
