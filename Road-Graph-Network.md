@@ -1,3 +1,5 @@
+See issue #67 
+
 Nov,01, 2018. Here is the link to the latest Road Graph Network in Rhino:
 
 181101_Road_graph_Gabi_1
@@ -5,3 +7,5 @@ Nov,01, 2018. Here is the link to the latest Road Graph Network in Rhino:
 It is not final. Some updates will be made
 
 The file as also the simple versions: The CAR-new_Simple is the one that is being used today as car_1_bad
+
+
