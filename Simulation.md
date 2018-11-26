@@ -1,6 +1,6 @@
 current simulation
 
-![](images/frame.png)
+![](images/simulation.png)
 
 ---- KeyBoard ShortCut -----
 
